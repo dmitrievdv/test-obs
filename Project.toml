@@ -1,0 +1,6 @@
+[deps]
+FITSIO = "525bcba6-941b-5504-bd06-fd0dc1a4d2eb"
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+ImageFiltering = "6a3955dd-da59-5b1f-98d4-e7296123deb5"
+Makie = "ee78f7c6-11fb-53f2-987a-cfe4a2b5a57a"
+Photometry = "af68cb61-81ac-52ed-8703-edc140936be4"
